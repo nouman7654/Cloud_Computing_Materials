@@ -1,4 +1,9 @@
-
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=cylinder&height=300&color=timeGradient&section=header&reversal=true&text=Muhammad+Nouman&textBg=false&fontSize=35&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=Cloud+Solution+Architect+%7C+Data+Analytics&descSize=17&descAlign=50&descAlignY=60"
+    width="100%"
+  />
+</p>
 <h1 align="center">Hi 👋, I'm Muhammad Nouman</h1>
 
 <h3 align="center">Aspiring Cloud Solution Architect | Data Analytics Enthusiast</h3>
